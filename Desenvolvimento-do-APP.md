@@ -1,3 +1,6 @@
+## Link do Video
+https://youtu.be/_7xFEj_B5Ng
+
 Primeiramente, começamos pelo o desenvolvimento da tela de login, já que ela seria a tela principal do nosso aplicativo
 
 ## Tela Login
