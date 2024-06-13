@@ -1,6 +1,3 @@
-## Link do Video Primeira Versão:
-
-
 ## Link do App Atualizado:
 https://youtu.be/5kUzO45x8kU
 
