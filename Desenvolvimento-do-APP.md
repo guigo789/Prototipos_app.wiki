@@ -1,4 +1,7 @@
-## Link do Video
+## Link do Video Primeira Versão:
+
+
+## Link do App Atualizado:
 https://youtu.be/5kUzO45x8kU
 
 Primeiramente, começamos pelo o desenvolvimento da tela de login, já que ela seria a tela principal do nosso aplicativo
